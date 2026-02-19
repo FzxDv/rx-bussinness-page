@@ -1,0 +1,231 @@
+.body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #0e0e0e;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 20px;
+    justify-content: center;
+
+
+}
+
+.card {
+    max-width: 100%;
+    margin: 20px auto;
+    background-color: #111111;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.card img {
+    width: 100%;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card-content h2 {
+    color: #ffffff;
+    font-size: 24px;
+}
+
+.card-content p {
+    color: #ffffff;
+}
+
+.whatsapp-button {
+    display: block;
+    width: 100%;
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #07a541;
+    color: #fff;
+    text-align: center;
+    font-weight: bold;
+    text-decoration: none;
+    ;
+    border-radius: 5px;
+}
+
+.whatsapp-button:hover {
+    background-color: #029e4d;
+}
+
+.slo_cont {
+    background-color: rgb(5, 92, 255);
+    color: #ffffff;
+    height: auto;
+    width: auto;
+    text-align: center;
+    justify-content: center;
+    font-family: "Poetsen One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    padding: 5px;
+}
+
+.imgcarrusel {
+
+    height: 50px;
+
+}
+
+h8 {
+
+    margin: 25px;
+    font-size: 20px;
+    width: 100%;
+    font-weight: bold;
+}
+
+footer {
+
+    bottom: 0;
+    width: 100%;
+    background-color: #030303e7;
+    background-repeat: no-repeat;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.contact-info,
+.social-media,
+.location {
+    flex: 1;
+    margin-bottom: 20px;
+    /* Agregar un espacio entre las secciones en dispositivos móviles */
+}
+
+.contact-info h3,
+.social-media h3,
+.location h3 {
+    color: #ffffff;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.contact-info p {
+    color: #ccc;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.social-media a,
+.location p {
+    color: #ccc;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.social-media a:hover {
+    color: #fff;
+}
+
+.location p:last-child {
+    margin-bottom: 0;
+}
+
+
+.about-us {
+    justify-content: start;
+    align-items: center;
+    max-width: auto;
+    /* margin: 20px auto; */
+    /* padding: 60px; */
+    height: auto;
+    background-color: #ffffff;
+
+}
+
+.textocarru {
+    text-align: right;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+
+
+/* Media queries para hacer el diseño responsivo */
+@media only screen and (max-width: 768px) {
+    .footer-content {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contact-info,
+    .social-media,
+    .location {
+        width: 100%;
+        text-align: center;
+    }
+
+    .contact-info,
+    .social-media {
+        margin-bottom: 30px;
+        /* Incrementar el espacio entre las secciones en dispositivos móviles */
+    }
+
+    .textocarru {
+        font-size: 13px;
+        margin-left: 220px;
+
+    }
+
+    .textocarru h5 {
+        font-size: 15px;
+    }
+}
+
+@media only screen and (max-width: 468px) {
+    .textocarru {
+        font-size: 10px;
+        margin-left: 200px;
+        margin-bottom: -30px;
+
+    }
+
+    .textocarru h5 {
+        font-size: 10px;
+    }
+
+}
+
+h6 {
+
+    bottom: 10px;
+    width: 100%;
+    color: #fff;
+    text-align: center;
+    padding: 0px 0;
+}
+.redes-sociales{
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-direction: column;
+    align-items: center;
+    margin: auto;
+}
+.facebook, .instagram {
+    transition: color 0.3s;
+    width: 10px;
+    height: 20px;
+}
